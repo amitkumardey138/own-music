@@ -1,0 +1,69 @@
+name: Bug report
+description: Report a problem in OWN Music or its documents
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The app is not released here yet, so this form is for people who already have a test version, or who found a mistake in the documents. For a mistake in the documents, write "none" in the phone, Android and DAC boxes.
+
+        OWN Music is a modified version of Shift. Please report OWN Music problems here, not to Shift. Issues are public, so check screenshots for private information.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What went wrong?
+      description: Say what you did, what you expected and what happened.
+      placeholder: |
+        1. I plugged in ...
+        2. I played ...
+        3. I expected ... but ...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      placeholder: "1.7"
+  - type: input
+    id: phone
+    attributes:
+      label: Phone
+      placeholder: CMF Phone 2 Pro
+    validations:
+      required: true
+  - type: input
+    id: android
+    attributes:
+      label: Android version
+      placeholder: "16"
+    validations:
+      required: true
+  - type: input
+    id: dac
+    attributes:
+      label: DAC model
+      placeholder: JCally JM6 Pro
+    validations:
+      required: true
+  - type: dropdown
+    id: output-mode
+    attributes:
+      label: Output mode
+      options:
+        - Exclusive
+        - Android
+        - Not sure
+        - Does not apply
+    validations:
+      required: true
+  - type: textarea
+    id: drops
+    attributes:
+      label: Drops report
+      description: For sound or connection problems, copy what the live DAC status shows - connection, output format, drops and recoveries.
+      placeholder: |
+        Output format:
+        Drops:
+        Recoveries:
+        Was the plug moving?
